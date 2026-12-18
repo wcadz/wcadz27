@@ -8,22 +8,9 @@
 ## I'm a Front End Developer!
 
   
-
-  
-
-- 🔭 Check out my recent project in my portfolio! Spoiler: it's the Movie app!
-
-  
-
-- 🌱 I’m currently mastering more stacks other than what I'm already using
-
   
 
 - 🤝 I’m looking to connect with people in the programming industry!
-
-  
-
-- 🥅 2022 Goals: Start applying to web dev jobs and meet developers
 
   
 
